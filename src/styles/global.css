@@ -1,0 +1,139 @@
+@import "./variables.css";
+@import "./reset.css";
+
+/* ─── Utility ─── */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn--primary {
+  background: var(--color-green-primary);
+  color: var(--color-white);
+}
+
+.btn--primary:hover {
+  background: var(--color-green-dark);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-green-primary);
+  border: 2px solid var(--color-green-primary);
+}
+
+.btn--outline:hover {
+  background: var(--color-green-primary);
+  color: var(--color-white);
+}
+
+.btn--learn-more {
+  background: var(--color-green-dark);
+  color: var(--color-white);
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn--learn-more:hover {
+  background: var(--color-green-light);
+}
+
+.btn--learn-more::after {
+  content: ">";
+  font-weight: 700;
+}
+
+/* ─── Section helpers ─── */
+.section {
+  padding: var(--section-padding);
+}
+
+.section--dark-overlay {
+  position: relative;
+  color: var(--color-white);
+}
+
+.section--dark-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-overlay-dark);
+  z-index: 0;
+}
+
+.section--dark-overlay > * {
+  position: relative;
+  z-index: 1;
+}
+
+.section__title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.section__subtitle {
+  text-align: center;
+  font-size: 1.125rem;
+  color: var(--color-text-light);
+  margin-bottom: 2.5rem;
+}
+
+/* ─── Image placeholders ─── */
+.placeholder-img {
+  background: linear-gradient(135deg, #c8d6c0 0%, #8aab7f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-green-dark);
+  font-size: 0.875rem;
+  font-style: italic;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ─── Background image sections (placeholder until real photos) ─── */
+.bg-section {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-placeholder {
+  background: linear-gradient(
+    135deg,
+    #3a5a2e 0%,
+    #5a7d4e 30%,
+    #4a6a3e 60%,
+    #2d4a22 100%
+  );
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .section {
+    padding: var(--section-padding-mobile);
+  }
+
+  .section__title {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+}

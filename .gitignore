@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tooling state
+.claude/
+
+# Raw client photo source files (web-optimized versions live in public/img/)
+src/assets/images/
+
+# Root-level source/scratch files (originals kept locally, copies live in public/)
+/tree.png
+/tree_alt.png
+/affordable.svg
+/local.svg
+/pricing.svg
+/team.svg
+/Copy of Harris Creek Trees - Website.pdf
