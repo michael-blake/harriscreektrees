@@ -1,4 +1,5 @@
-const ESTIMATE_URL = "https://forms.google.com/placeholder-estimate-form";
+const ESTIMATE_URL =
+  "https://docs.google.com/forms/d/1912kEjbKaZu1WFhmdekCIKnjk7kglOT7S2RSpvfspFc/viewform";
 
 export function renderEstimateStrip(): void {
   const section = document.createElement("section");
